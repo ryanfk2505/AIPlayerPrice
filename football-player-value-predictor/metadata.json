@@ -1,0 +1,6 @@
+{
+  "name": "Football Player Value Predictor",
+  "description": "A premium, professional football player market value predictor powered by machine learning and scouting analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
